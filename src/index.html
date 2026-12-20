@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <h1>FireBase Learning</h1>
+    <script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import { getFirestore } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+const firebaseConfig = {
+  apiKey: "AIzaSyACwOTxonI5Om2DNp7OjYV-pa3tvXo_Qxo",
+  authDomain: "fir-b7daf.firebaseapp.com",
+  projectId: "fir-b7daf",
+  storageBucket: "fir-b7daf.firebasestorage.app",
+  messagingSenderId: "668643161712",
+  appId: "1:668643161712:web:1216be027e129cf51466b5",
+  measurementId: "G-1C6GBEP6Q4"
+};
+const app=initializeApp(firebaseConfig);
+const db =getFirestore(app);
+console.log(db);
+    </script>
+    
+</body>
+</html>
